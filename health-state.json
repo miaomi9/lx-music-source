@@ -18,7 +18,7 @@
     },
     "88.lxmusic.xn--fiqs8s": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "97.64.37.235": {
       "consecutive_failures": 0,
@@ -81,8 +81,8 @@
       "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 2,
+      "last_status": "失效"
     },
     "api.qishui.com": {
       "consecutive_failures": 0,
@@ -109,8 +109,8 @@
       "last_status": "失效"
     },
     "api.xunhuisi.store": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "api.yaohud.cn": {
       "consecutive_failures": 0,
@@ -169,8 +169,8 @@
       "last_status": "异常"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -181,7 +181,7 @@
       "last_status": "可用"
     },
     "mcp.nianxinxz.com": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "last_status": "异常"
     },
     "metings.qjqq.cn": {
@@ -193,8 +193,8 @@
       "last_status": "异常"
     },
     "music-api.gdstudio.xyz": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "music-dl.sayqz.com": {
       "consecutive_failures": 2,
@@ -325,7 +325,7 @@
     "grass": "异常",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "可用",
+    "huibq": "异常",
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
@@ -336,5 +336,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-17 07:18"
+  "updated_at": "2026-12-18 04:52"
 }
