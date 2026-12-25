@@ -169,8 +169,8 @@
       "last_status": "异常"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -182,7 +182,7 @@
     },
     "mcp.nianxinxz.com": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "metings.qjqq.cn": {
       "consecutive_failures": 0,
@@ -221,7 +221,7 @@
       "last_status": "可用"
     },
     "musicapi.haitangw.net": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
@@ -249,7 +249,7 @@
       "last_status": "异常"
     },
     "qt.haitangw.net": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "search.kuwo.cn": {
@@ -325,7 +325,7 @@
     "grass": "异常",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "可用",
+    "huibq": "异常",
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
@@ -336,5 +336,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-25 05:44"
+  "updated_at": "2026-12-26 05:45"
 }
